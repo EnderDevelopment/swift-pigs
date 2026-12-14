@@ -1,0 +1,3 @@
+# FastPigs configuration
+# How many times faster pigs move when ridden (1.0 = vanilla speed, max 5.0).
+speed-multiplier: 2.0

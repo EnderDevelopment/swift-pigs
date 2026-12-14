@@ -1,0 +1,14 @@
+name: FastPigs
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: Makes pigs faster while riding them.
+commands:
+  pigspeed:
+    description: Show or set the pig speed multiplier.
+    usage: /pigspeed [multiplier]
+    permission: fastpigs.speed
+permissions:
+  fastpigs.speed:
+    description: Allows using /pigspeed.
+    default: op
